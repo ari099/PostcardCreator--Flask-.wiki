@@ -3,10 +3,11 @@
 This is an implementation of "Postcard Creator" in Flask (awesome Python microframework) currently still in development.
 
 ## How it works:
-1. Run 'app.py' when you download and extract the project (if you don't want to clone it.
-2. You upload a photo
-3. On the postcards page, create the new postcard
-4. Send your new postcard
+1. Run 'app.py' when you download and extract the project (if you don't want to clone it)
+2. Go to a browser and type 'https://localhost/5000' (the port number might be different on your machine. The url should show in a console window when you run the project)
+3. You upload a photo
+4. On the postcards page, create the new postcard
+5. Send your new postcard
 
 ## Requirements
 To run this project you need make sure to download and install pip and Python 3
