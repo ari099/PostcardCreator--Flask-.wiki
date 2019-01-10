@@ -10,6 +10,8 @@ This is an implementation of "Postcard Creator" in Flask (awesome Python microfr
 
 ## Requirements
 To run this project you need make sure to download and install pip and Python 3
+* To install pip, go [here](https://pip.pypa.io/en/stable/installing/)
+* To install Python 3, go [here](https://www.python.org/downloads/)
 
 Once those are installed, make sure you run the following commands on your command line:
 
