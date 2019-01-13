@@ -4,6 +4,7 @@ This is an implementation of "Postcard Creator" in Flask (awesome Python microfr
 
 ## How it works:
 1. Run 'app.py' when you download and extract the project (if you don't want to clone it)
+   * Make sure to set the SMTP server settings in this file before you run the project. This will allow you to send emails with the new postcard.
 2. Go to a browser and type 'https://localhost/5000' (the port number might be different on your machine. The url should show in a console window when you run the project)
 3. You upload a photo
 4. On the postcards page, create the new postcard
